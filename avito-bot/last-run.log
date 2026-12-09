@@ -1,8 +1,12 @@
 subscribers: 2
 who 1257818936: username=ZZZ6… name=.…(1)
 who 249979054: username=Econ… name=Ec…(10)
+tg send failed for one chat: HTTPError
 autoload report 638038330 summarized
 avito chats fetched: 20
+tg send failed for one chat: HTTPError
+tg send failed for one chat: HTTPError
+tg send failed for one chat: HTTPError
 HTTP 402 from api.avito.ru
 === WEBHOOK DIAG ===
 avito token: OK
