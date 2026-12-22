@@ -5,7 +5,7 @@ tg send failed for one chat: HTTPError
 autoload report 638038330 summarized
 avito chats fetched: 20
 tg send failed for one chat: HTTPError
-tg send failed for one chat: URLError
+tg send failed for one chat: HTTPError
 tg send failed for one chat: HTTPError
 HTTP 402 from api.avito.ru
 === WEBHOOK DIAG ===
